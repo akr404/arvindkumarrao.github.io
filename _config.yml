@@ -1,0 +1,79 @@
+title: Arvind’s Notes
+description: System design • DSA • LLD • Papers
+url: ""  # set to https://yourdomain.com later
+baseurl: ""  # leave empty for username.github.io root
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /posts/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+collections:
+  papers:
+    output: true
+    permalink: /papers/:name/
+  system_design:
+    output: true
+    permalink: /system-design/:name/
+  algorithms:
+    output: true
+    permalink: /algorithms/:name/
+  lld:
+    output: true
+    permalink: /lld/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: "papers"
+    values:
+      layout: item
+  - scope:
+      path: ""
+      type: "system_design"
+    values:
+      layout: item
+  - scope:
+      path: ""
+      type: "algorithms"
+    values:
+      layout: item
+  - scope:
+      path: ""
+      type: "lld"
+    values:
+      layout: item
+
+navigation:
+  - title: Home
+    url: /
+  - title: Archive
+    url: /archive/
+  - title: System Design
+    url: /system-design/
+  - title: Algorithms
+    url: /algorithms/
+  - title: LLD
+    url: /lld/
+  - title: Papers
+    url: /papers/
+  - title: About
+    url: /about/
+  - title: Contact
+    url: /contact/
+
+# Uncomment and set your custom domain to enable canonical URLs
+# url: "https://notes.yourdomain.com"
